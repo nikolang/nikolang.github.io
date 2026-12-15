@@ -1,4 +1,3 @@
--MaskedBandit-
 -Nyrix-
 3EyedTiger
 5346255828813662 00fb
@@ -304,7 +303,6 @@ ZoeSnowfox
 ZynnyThePROTO
 ~C O S M O~
 ~Faye Kitsune~
-~SushiDeFerret~
 ~Tatsua~
 ~TheKingDuck~
 ~~CyberNix~~
